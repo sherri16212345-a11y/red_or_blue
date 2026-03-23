@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://0wt0odjff76j"]
+
+[ext_resource type="Script" uid="uid://b00nea4u7ycv5" path="res://scripts/star_ui.gd" id="1_nd8jq"]
+[ext_resource type="Texture2D" uid="uid://w1hfxma5kcle" path="res://images/star-removebg-preview.png" id="2_hxpa7"]
+
+[node name="star ui" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nd8jq")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 96.0
+offset_top = -2.0
+offset_right = 136.0
+offset_bottom = 21.0
+scale = Vector2(3.4435797, 3.052025)
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.37007874, 0.29486796)
+texture = ExtResource("2_hxpa7")

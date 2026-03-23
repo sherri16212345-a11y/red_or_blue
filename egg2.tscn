@@ -1,0 +1,231 @@
+[gd_scene load_steps=34 format=3 uid="uid://c3bfvlvsk6mq8"]
+
+[ext_resource type="Script" uid="uid://dj2ymmwcaiox" path="res://scripts/egg2.gd" id="1_cne4n"]
+[ext_resource type="Texture2D" uid="uid://bb4lrr68hnb6i" path="res://images/eggnobg.png" id="2_puqni"]
+[ext_resource type="Texture2D" uid="uid://ct1df23aukeq4" path="res://images/field 1.JPG" id="3_klhif"]
+[ext_resource type="Texture2D" uid="uid://whoh684uus52" path="res://images/IMG_0875.png" id="4_6ufwl"]
+[ext_resource type="Texture2D" uid="uid://5dlvug2wcv7r" path="res://images/IMG_0876.png" id="5_kkvo2"]
+[ext_resource type="Texture2D" uid="uid://f8xptf5bs7b2" path="res://images/IMG_0877.png" id="6_nhwsl"]
+[ext_resource type="Texture2D" uid="uid://b065jjq0gobl5" path="res://images/IMG_0878.png" id="7_ydxsc"]
+[ext_resource type="Texture2D" uid="uid://bdh3hpyvdxuc1" path="res://images/IMG_0879.png" id="8_taiw3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ebf4q"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t1ul0"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2epbb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d5xyp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bplky"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wr0wj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vjr7t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_st7u8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ww1b7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ebf4q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t1ul0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b5u72"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n4epj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w46sc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_75ds2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2epbb"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_illox"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l2vg3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2a5wt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_42v6n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2df4r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kw8fe"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_87csh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5w86q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tkx1l"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_cne4n")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 270.0
+offset_top = -325.0
+offset_right = 270.0
+offset_bottom = -325.0
+scale = Vector2(3.216, 3)
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebf4q")
+
+[node name="Button" type="Button" parent="CanvasLayer/Control/PanelContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_t1ul0")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2epbb")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_d5xyp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bplky")
+icon = ExtResource("2_puqni")
+
+[node name="Field1" type="Sprite2D" parent="."]
+position = Vector2(961.5, 541.00006)
+scale = Vector2(0.96651894, 0.60276896)
+texture = ExtResource("3_klhif")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer2"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 270.0
+offset_top = -325.0
+offset_right = 270.0
+offset_bottom = -325.0
+scale = Vector2(3.216, 3)
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer2/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebf4q")
+
+[node name="Button" type="Button" parent="CanvasLayer2/Control/PanelContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_wr0wj")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_vjr7t")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_st7u8")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ww1b7")
+icon = ExtResource("4_6ufwl")
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer3"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 270.0
+offset_top = -325.0
+offset_right = 270.0
+offset_bottom = -325.0
+scale = Vector2(3.216, 3)
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer3/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebf4q")
+
+[node name="Button" type="Button" parent="CanvasLayer3/Control/PanelContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ebf4q")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_t1ul0")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_b5u72")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_n4epj")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_w46sc")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_75ds2")
+theme_override_styles/focus = SubResource("StyleBoxFlat_2epbb")
+icon = ExtResource("5_kkvo2")
+
+[node name="CanvasLayer4" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer4"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 270.0
+offset_top = -325.0
+offset_right = 270.0
+offset_bottom = -325.0
+scale = Vector2(3.216, 3)
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer4/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebf4q")
+
+[node name="Button" type="Button" parent="CanvasLayer4/Control/PanelContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_t1ul0")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_illox")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_l2vg3")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2a5wt")
+icon = ExtResource("6_nhwsl")
+
+[node name="CanvasLayer5" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer5"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 270.0
+offset_top = -325.0
+offset_right = 270.0
+offset_bottom = -325.0
+scale = Vector2(3.216, 3)
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer5/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebf4q")
+
+[node name="Button" type="Button" parent="CanvasLayer5/Control/PanelContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_t1ul0")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_42v6n")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_2df4r")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_kw8fe")
+icon = ExtResource("7_ydxsc")
+
+[node name="CanvasLayer6" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer6"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 270.0
+offset_top = -325.0
+offset_right = 270.0
+offset_bottom = -325.0
+scale = Vector2(3.216, 3)
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer6/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebf4q")
+
+[node name="Button" type="Button" parent="CanvasLayer6/Control/PanelContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_t1ul0")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_87csh")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5w86q")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_tkx1l")
+icon = ExtResource("8_taiw3")
+
+[connection signal="pressed" from="CanvasLayer/Control/PanelContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer2/Control/PanelContainer/Button" to="." method="_on_button_pressed_2"]
+[connection signal="pressed" from="CanvasLayer3/Control/PanelContainer/Button" to="." method="_on_button_pressed_3"]
+[connection signal="pressed" from="CanvasLayer4/Control/PanelContainer/Button" to="." method="_on_button_pressed_4"]
+[connection signal="pressed" from="CanvasLayer5/Control/PanelContainer/Button" to="." method="_on_button_pressed_5"]
+[connection signal="pressed" from="CanvasLayer6/Control/PanelContainer/Button" to="." method="_on_button_pressed_6"]

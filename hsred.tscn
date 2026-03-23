@@ -1,0 +1,52 @@
+[gd_scene load_steps=9 format=3 uid="uid://bannlgi8np16b"]
+
+[ext_resource type="Script" uid="uid://65gsmjrxr6rv" path="res://scripts/hsred.gd" id="1_apqlf"]
+[ext_resource type="Texture2D" uid="uid://dys0k2wfoplnj" path="res://images/high_stakes_red-removebg-preview.png" id="2_apqlf"]
+[ext_resource type="Texture2D" uid="uid://ct1df23aukeq4" path="res://images/field 1.JPG" id="3_felk1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ebf4q"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t1ul0"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2epbb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d5xyp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bplky"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_apqlf")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 496.0
+offset_top = 120.99994
+offset_right = 496.0
+offset_bottom = 120.99994
+scale = Vector2(3.216, 3)
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ebf4q")
+
+[node name="Button" type="Button" parent="CanvasLayer/Control/PanelContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_t1ul0")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2epbb")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_d5xyp")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bplky")
+icon = ExtResource("2_apqlf")
+
+[node name="Field1" type="Sprite2D" parent="."]
+position = Vector2(959.5, 540.00006)
+scale = Vector2(0.9547021, 0.5889244)
+texture = ExtResource("3_felk1")
+
+[connection signal="pressed" from="CanvasLayer/Control/PanelContainer/Button" to="." method="_on_button_pressed"]
